@@ -4,7 +4,7 @@ GlanceRail 是一款 macOS 菜单栏工具，帮助你查看系统状态、排�
 
 ## 下载测试版
 
-到 [Releases](https://github.com/hanyang10hao/GlanceRail/releases) 下载 v0.8.0 公开测试 ZIP。支持 Apple 芯片 Mac，最低 macOS 15.0。解压后将 GlanceRail 拖入「应用程序」，再从菜单栏打开。
+到 [Releases](https://github.com/hanyang10hao/GlanceRail/releases) 下载 v0.9.0 公开测试 ZIP。支持 Apple 芯片 Mac，最低 macOS 15.0。解压后将 GlanceRail 拖入「应用程序」，再从菜单栏打开。
 
 测试包采用临时签名（ad hoc），尚未通过 Apple 公证，macOS 可能阻止首次打开。
 
@@ -15,6 +15,7 @@ GlanceRail 是一款 macOS 菜单栏工具，帮助你查看系统状态、排�
 - 如果本机已安装并登录 Codex，查看账户额度和重置时间。
 - 在「设置 → 数据与账号 → 本机历史」启用默认关闭的七天历史，从「诊断与历史」回看趋势和系统状态事件。
 - 在「设置 → 异常提醒」中选择内存压力、散热负载和启动盘空间提醒。三项默认关闭，可静音一小时。
+- 在「关注数据」中为概览和菜单栏分别选择项目。点击查看来源日期、最近更新和可重试时间。
 
 ## 反馈
 
