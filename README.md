@@ -4,9 +4,15 @@ GlanceRail 是一款 macOS 菜单栏工具，帮助你查看系统状态、排�
 
 ## 下载测试版
 
-到 [Releases](https://github.com/hanyang10hao/GlanceRail/releases) 下载 v0.9.0 公开测试 ZIP。支持 Apple 芯片 Mac，最低 macOS 15.0。解压后将 GlanceRail 拖入「应用程序」，再从菜单栏打开。
+[下载 v1.0.0 公开测试版（ZIP）](https://github.com/hanyang10hao/GlanceRail/releases/download/v1.0.0/GlanceRail-1.0.0-macos-arm64.zip) · [查看更新说明](https://github.com/hanyang10hao/GlanceRail/releases/tag/v1.0.0) · [历史版本](https://github.com/hanyang10hao/GlanceRail/releases)
+
+支持 Apple 芯片 Mac，最低 macOS 15.0。升级前请退出旧版。如果启用了本机历史，建议先备份 `~/Library/Application Support/GlanceRail/` 文件夹。解压后将 GlanceRail 拖入「应用程序」，再从菜单栏打开。
 
 测试包采用临时签名（ad hoc），尚未通过 Apple 公证，macOS 可能阻止首次打开。
+
+## 本次测试重点
+
+v1.0.0 改进了本机历史数据库的兼容性检查。遇到无法识别的数据库版本时，应用会提示历史不可用，并保留原数据库。实时监控仍可使用。欢迎反馈升级后偏好设置是否保留、历史趋势能否正常打开，以及睡眠唤醒后浮窗是否仍可操作。
 
 ## 可以试什么
 
